@@ -1,0 +1,17 @@
+# --- SYSTEM & IDE ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- FRONTEND (NodeJS) ---
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# --- BACKEND (Python) ---
+backend/__pycache__/
+backend/venv/
+backend/.env
+backend/.pytest_cache/
+*.pyc
